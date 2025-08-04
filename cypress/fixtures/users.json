@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "email": "admin@example.com",
+    "password": "admin123",
+    "firstName": "Admin",
+    "lastName": "User",
+    "role": "administrator",
+    "isActive": true
+  },
+  {
+    "id": 2,
+    "username": "testuser",
+    "email": "test@example.com",
+    "password": "test123",
+    "firstName": "Test",
+    "lastName": "User",
+    "role": "user",
+    "isActive": true
+  },
+  {
+    "id": 3,
+    "username": "guest",
+    "email": "guest@example.com",
+    "password": "guest123",
+    "firstName": "Guest",
+    "lastName": "User",
+    "role": "guest",
+    "isActive": false
+  }
+]

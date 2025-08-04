@@ -1,0 +1,32 @@
+{
+  "name": "cypress-boilerplate",
+  "version": "1.0.0",
+  "description": "A simple Cypress boilerplate project with all necessary configuration files",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:headless": "cypress run --headless",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:run:firefox": "cypress run --browser firefox",
+    "cy:run:edge": "cypress run --browser edge",
+    "cy:run:spec": "cypress run --spec",
+    "cy:verify": "cypress verify",
+    "cy:info": "cypress info",
+    "test": "cypress run",
+    "test:headless": "cypress run --headless",
+    "test:open": "cypress open"
+  },
+  "keywords": [
+    "cypress",
+    "testing",
+    "e2e",
+    "automation",
+    "boilerplate"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^14.5.3"
+  }
+}
